@@ -1,4 +1,4 @@
-# Multi-Tenancy with RLS Policy in PostgreSQL
+# No-ORM Tenant-Scoped PostgreSQL API Layer Architecture
 
 ## Table of Contents
 - [Motivation](#motivation)
