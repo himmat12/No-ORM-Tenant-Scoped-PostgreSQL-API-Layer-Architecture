@@ -1,4 +1,4 @@
-# No-ORM Tenant-Scoped PostgreSQL API Layer Architecture
+# No-ORM Tenant Scoped PostgreSQL API Layer Architecture
 
 ## Table of Contents
 - [Motivation](#motivation)
@@ -12,9 +12,9 @@
 
 In the modern software industry, Software as a Service (SaaS) is a familiar term in the technology space. However, most of us might not yet know how these services are provided as software solutions to end users while storing everyone’s data privately and securely in the database.
 
-Yes, we are talking about a database design approach called Multi-Tenancy, which is implemented primarily to isolate multiple tenants’ (users/enterprises/teams) sensitive data on resources that are shared between hundreds to millions of other tenants. SaaS products are the prime candidates that cannot compromise end users’ data due to invisible exploits and backdoors left in your system in production.
+Yes, we are talking about a database design approach called Multi-Tenancy, which is implemented primarily to isolate multiple tenants’ (users/enterprises/teams) sensitive data on resources that are shared between hundreds to millions of other tenants. SaaS products are the prime candidates that cannot compromise end users’ data due to invisible exploits and back-doors left in your system in production.
 
-This repository contains a production-ready data and service layer template for implementing a Multi-Tenant design architecture with Row-Level Security (RLS) policies in PostgreSQL.
+This repository contains API layer architecture for implementing a Multi-Tenant design pattern with Row-Level Security (RLS) policies in PostgreSQL.
 
 The goal is to isolate all data tables in the database with shared data between multiple tenants by validating each row-level access through PostgreSQL’s built-in RLS feature and RLS policies.
 
